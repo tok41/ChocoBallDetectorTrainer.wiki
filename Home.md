@@ -24,6 +24,6 @@
 
 ## 注意事項
 
-- [MITTライセンス](https://github.com/tok41/ChocoBallDetectorTrainer/blob/main/LICENSE)の範囲で自由に使ってもらって結構です
+- [MITライセンス](https://github.com/tok41/ChocoBallDetectorTrainer/blob/main/LICENSE)の範囲で自由に使ってもらって結構です
 - 実行環境の構築などの質問には答えるかもしれませんがあくまでベストエフォートです
 - 画像データ、モデルファイルが欲しいという方は個別に連絡ください
